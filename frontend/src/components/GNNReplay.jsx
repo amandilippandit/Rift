@@ -199,7 +199,7 @@ export default function GNNReplay({ sigmaData, containerWidth }) {
                 ref={containerRef}
                 style={{
                     width: "100%",
-                    height: 480,
+                    height: 420,
                     position: "relative",
                     background: "#050505"
                 }}
