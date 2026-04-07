@@ -13,7 +13,7 @@ app = FastAPI(title="Money Muling Detection Engine", version="1.0.0")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
+    allow_origins=["*"]  # TODO: restrict in production,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
