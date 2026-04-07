@@ -19,5 +19,5 @@ RAPID_EXIT_SCORE = 95.0
 
 # API settings
 API_TITLE = "Money Muling Detection Engine"
-API_VERSION = "2.0.0"
+API_VERSION = "2.1.0"
 DEFAULT_SAMPLE_PATH = "data/test_complex_scenarios.csv"
