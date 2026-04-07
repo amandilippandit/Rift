@@ -9,7 +9,7 @@ export default function ReconstructionSummary({ ring }) {
     const network = ring.network ?? ring.network_structure ?? {};
     const roles = network.role_breakdown ?? {};
 
-    const riskColor = ring.risk_score >= 80 ? "#ff4444"
+    const riskColor = (ring.risk_score ?? 0) >= 80 ? "#ff4444"
         : ring.risk_score >= 60 ? "#ff8800"
             : "#ffcc00";
 
