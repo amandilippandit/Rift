@@ -13,6 +13,18 @@ export default {
         border: "#334155",
         primary: "#3b82f6",
         danger: "#ef4444",
+        warning: "#f59e0b",
+        success: "#22c55e",
+      },
+      animation: {
+        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'fade-in': 'fadeIn 0.5s ease-out',
+      },
+      keyframes: {
+        fadeIn: {
+          '0%': { opacity: '0', transform: 'translateY(4px)' },
+          '100%': { opacity: '1', transform: 'translateY(0)' },
+        },
       },
     },
   },
