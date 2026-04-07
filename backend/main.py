@@ -62,7 +62,7 @@ def _build_report_payload(result: dict) -> dict:
 
 @app.get("/health")
 def health_check():
-    return {"status": "healthy", "version": "2.0.0"}
+    return {"status": "healthy", "version": "2.1.0", "engine": "nacht-detect"}
 
 @app.get("/")
 def read_root():
