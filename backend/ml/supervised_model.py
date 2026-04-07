@@ -24,7 +24,7 @@ class SupervisedFraudModel:
         
         # 1. Build Graph & Embeddings
         G = build_graph(df_train)
-        embeddings = generate_graph_embeddings(G, embedding_dim=32) # Smaller dim for speed
+        embeddings = generate_graph_embeddings(G, embedding_dim=32)
         
         # 2. Extract Features
         features_df = extract_features(df_train, G)
