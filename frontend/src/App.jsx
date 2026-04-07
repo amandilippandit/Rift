@@ -266,7 +266,7 @@ export default function App() {
       {/* ── Footer ── */}
       <footer className="flex-none px-6 py-2.5 border-t border-slate-800/40 text-[9px] text-slate-700 flex justify-between items-center font-bold uppercase tracking-widest bg-slate-900/20">
         <div>Nacht Detect · Operational</div>
-        <div>GCN-Layer2 + Gemini-2.0-Flash</div>
+        <div>GCN-Layer2 · XGBoost · Gemini-2.0-Flash</div>
         <div>Latency: {data?.summary?.processing_time_seconds || 0}s</div>
       </footer>
     </div>
