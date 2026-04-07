@@ -241,7 +241,7 @@ def rapid_inflow_exit_detector(
                 'new_dest_ratio'   : round(new_dest_ratio, 3),
                 'first_exit_mins'  : round(first_exit_mins, 1),
                 'exit_destinations': rapid_exits['receiver_id'].tolist(),
-                'risk_level'       : 'CRITICAL' if first_exit_mins < 60 else 'HIGH'
+                'risk_level': 'CRITICAL' if first_exit_mins < 30 else 'HIGH' if first_exit_mins < 120 else 'MEDIUM'
             })
 
     return alerts
