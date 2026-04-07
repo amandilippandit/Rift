@@ -90,9 +90,9 @@ const GraphVisualization = ({ data, activeReconstruction = null }) => {
         if (fgRef.current && graphData.nodes.length > 0) {
             try {
                 const linkForce = fgRef.current.d3Force("link");
-                if (linkForce) linkForce.distance(15).strength(2.5);
+                if (linkForce) linkForce.distance(12).strength(3.0);
                 const chargeForce = fgRef.current.d3Force("charge");
-                if (chargeForce) chargeForce.strength(-25);
+                if (chargeForce) chargeForce.strength(-30);
                 const centerForce = fgRef.current.d3Force("center");
                 if (centerForce) centerForce.strength(1.5);
             } catch (e) {
