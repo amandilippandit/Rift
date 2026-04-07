@@ -104,6 +104,7 @@ def generate_crime_narrative(trail, ring_meta):
     if not trail: return "No reconstruction available for this ring."
     
     summary = f"Operation {trail['ring_id']} involved laundering ₹{trail['total_amount']:,.2f}. "
-    summary += f"Money entered through {trail['entry_point']} and was layered through {len(trail['timeline'])} transitions."
+    summary += f"Money entered through {trail['entry_point']} and was layered through {len(trail['timeline'])} transitions. "
+    summary += f"Exit point: {trail['exit_point']}."
     
     return summary
