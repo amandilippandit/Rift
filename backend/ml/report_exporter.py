@@ -21,7 +21,7 @@ class ReportExporter:
         self.df                   = df
         self.node_roles           = node_roles             # {account_id: role_str}
         self.node_scores          = node_scores            # {account_id: float 0-100}
-        self.generated_at         = datetime.now().isoformat()
+        self.generated_at = datetime.utcnow().isoformat() + 'Z'
         self.output_dir           = Path("reports")
         self.output_dir.mkdir(exist_ok=True)
 
