@@ -193,6 +193,10 @@ async def detect_money_muling(file: UploadFile = File(...)):
         traceback.print_exc()
         raise HTTPException(status_code=500, detail=str(e))
 
+import logging
+logging.basicConfig(level=logging.INFO)
+logger = logging.getLogger(__name__)
 if __name__ == "__main__":
     import uvicorn
+    logger.info("Starting Nacht Detect engine...")
     uvicorn.run(app, host="0.0.0.0", port=8000)
