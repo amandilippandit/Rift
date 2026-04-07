@@ -56,7 +56,7 @@ def detect_shells(G: nx.DiGraph, df: pd.DataFrame) -> List[List[str]]:
             
     return shells
 
-def validate_shell_flow(chain: List[str], df: pd.DataFrame) -> bool:
+def validate_shell_flow(chain: List[str], df: pd.DataFrame, max_decay: float = 0.2) -> bool:
     """
     Validates that a chain of nodes represents a flow of funds.
     1. Time must be increasing (t1 <= t2 <= t3)
