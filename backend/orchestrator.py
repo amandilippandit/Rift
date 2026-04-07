@@ -253,7 +253,7 @@ def analyze_transactions(df: pd.DataFrame) -> Dict[str, Any]:
         if "center_account" in ring:
             ring_centers.add(ring['center_account'])
 
-    print(f"DEBUG: Found {len(fraud_rings)} rings and {len(ring_centers)} ring centers")
+    # Ring detection complete
 
     for acc in all_accounts:
         suspicious_info = next((a for a in suspicious_accounts if a['account_id'] == acc), None)
