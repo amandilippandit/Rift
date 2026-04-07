@@ -51,7 +51,7 @@ class SupervisedFraudModel:
             objective='binary:logistic',
             n_estimators=100,
             learning_rate=0.1,
-            max_depth=6,
+            max_depth=5,
             random_state=42,
             eval_metric='logloss'
         )
