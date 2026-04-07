@@ -1,3 +1,8 @@
+"""Graph Convolutional Network for node-level fraud classification.
+
+Uses a 2-layer GCN with ReLU activation and softmax output,
+implemented in pure NumPy for zero-dependency inference.
+"""
 import numpy as np
 import networkx as nx
 from typing import Dict, List, Any
