@@ -95,7 +95,7 @@ function StreamingBubble({ text }) {
             <div className="max-w-[82%] bg-slate-900/70 border border-slate-800/50 rounded-2xl rounded-tl-sm px-4 py-3 text-xs text-slate-300 leading-relaxed whitespace-pre-wrap">
                 {text}
                 {/* Blinking cursor */}
-                <span className="inline-block w-1.5 h-3.5 bg-violet-400 ml-0.5 align-text-bottom animate-pulse rounded-sm" />
+                <span className="inline-block w-1.5 h-3.5 bg-violet-400 ml-0.5 align-text-bottom animate-pulse rounded-full" />
             </div>
         </div>
     );
