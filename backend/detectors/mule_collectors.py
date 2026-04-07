@@ -1,3 +1,8 @@
+"""Mule collector detection via behavioral pattern analysis.
+
+Detects accounts exhibiting sudden inflow from multiple new,
+unrelated sources — a hallmark of organized money mule networks.
+"""
 import pandas as pd
 import numpy as np
 import networkx as nx
