@@ -28,7 +28,7 @@ function RingSummaryTable({ rings }) {
         <tbody>
           {rings.map((ring, i) => (
             <tr key={ring.ring_id}
-              className={`border-b border-slate-800/40 hover:bg-slate-800/20 transition-colors ${i % 2 === 0 ? "" : "bg-slate-900/20"}`}>
+              className={`border-b border-slate-800/40 hover:bg-slate-800/30 transition-colors ${i % 2 === 0 ? "" : "bg-slate-900/20"}`}>
               <td className="px-4 py-3 font-mono font-bold text-slate-300 whitespace-nowrap">{ring.ring_id}</td>
               <td className="px-4 py-3">
                 <span className="px-2 py-0.5 rounded-full bg-violet-500/15 text-violet-300 font-bold uppercase text-[9px] border border-violet-500/20">
