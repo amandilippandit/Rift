@@ -1,3 +1,4 @@
+import logging
 import networkx as nx
 import numpy as np
 import pandas as pd
@@ -15,7 +16,7 @@ def generate_graph_embeddings(G: nx.DiGraph, embedding_dim: int = 64) -> Dict[st
     if len(G.nodes()) == 0:
         return {}
         
-    print("Generating Graph Embeddings...")
+    logging.getLogger(__name__).info("Generating graph embeddings...")
     
     # Check if we have enough nodes for meaningful embedding
     if len(G.nodes()) < 10:
