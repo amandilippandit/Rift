@@ -126,7 +126,7 @@ def extract_features(df: pd.DataFrame, G: nx.DiGraph) -> pd.DataFrame:
             
     features['cycle_repetition_count'] = pd.Series(cycle_reps_map)
 
-    # Fix 2: Log-Transform Amount Features
+    # Log-transform to handle skewed distributions
     amount_cols = ['total_sent', 'total_recv', 'net_flow', 'total_volume']
     # Ensure cols exist
     for col in amount_cols:
