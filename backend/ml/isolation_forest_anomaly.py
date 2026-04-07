@@ -44,7 +44,7 @@ def calculate_ml_suspicion_scores(df: pd.DataFrame) -> Dict[str, float]:
     
     # Train Isolation Forest
     # Contamination assumption: ~1-2% fraud in realistic datasets
-    clf = IsolationForest(contamination=0.02, random_state=42, n_estimators=200) 
+    clf = IsolationForest(contamination=0.02, random_state=42, n_estimators=250) 
     clf.fit(X_scaled)
     
     # Get Base scores
