@@ -4,7 +4,7 @@ export default function Navbar({ onReset }) {
             <div className="navbar-brand">
                 <div className="logo-icon">🕵️</div>
                 <span>NACHT Financial Forensics</span>
-                <span className="navbar-badge">2026</span>
+                <span className="navbar-badge">v2.0</span>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', color: 'var(--text-secondary)', fontSize: '0.82rem' }}>
                 {onReset && (
