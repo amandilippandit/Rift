@@ -178,6 +178,7 @@ const GraphVisualization = ({ data, activeReconstruction = null }) => {
             <div className="absolute top-4 right-4 z-10">
                 <button
                     onClick={() => fgRef.current.zoomToFit(800, 100)}
+                    title="Press R to reset"
                     className="bg-slate-800/50 hover:bg-slate-700/80 text-slate-300 text-[10px] font-bold uppercase px-3 py-1.5 rounded border border-slate-700 backdrop-blur transition-all"
                 >
                     Reset View (Fit)
