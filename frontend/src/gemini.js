@@ -42,7 +42,7 @@ function buildBody(systemPrompt, history) {
         },
         contents: toContents(history),
         generationConfig: {
-            temperature: 0.3,                              // factual, low hallucination
+            temperature: 0.25,                              // factual, low hallucination
             maxOutputTokens: 2048,
             topP: 0.8,
         },
