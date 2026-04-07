@@ -94,7 +94,7 @@ def extract_features(df: pd.DataFrame, G: nx.DiGraph) -> pd.DataFrame:
     
     # --- 5. Temporal Features ---
     # Burst Score: Max txs in a single hour
-    df['hour'] = df['timestamp'].dt.floor('H')
+    df['hour'] = df['timestamp'].dt.floor('h')
     bursts = df.groupby(['sender_id', 'hour']).size().groupby('sender_id').max().rename('max_hourly_tx')
     features = features.join(bursts).fillna(0)
     features['burst_score'] = features['max_hourly_tx'] # Simple proxy

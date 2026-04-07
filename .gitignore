@@ -18,3 +18,22 @@ __pycache__/
 
 # Generated report exports (regenerated on every backend run)
 reports/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# Python
+*.egg-info/
+*.egg
+.pytest_cache/
+htmlcov/
+.coverage

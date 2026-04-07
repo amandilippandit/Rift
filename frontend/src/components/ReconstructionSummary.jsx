@@ -20,42 +20,6 @@ export default function ReconstructionSummary({ ring }) {
             padding: "12px 20px",
             flexShrink: 0,
         }}>
-            {/* Row 1 — key numbers */}
-            <div style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(5, 1fr)",
-                gap: 12,
-                marginBottom: 10,
-            }}>
-                {[
-                    ["Risk Score", `${(ring.risk_score || 0).toFixed(0)}/100`, riskColor],
-                    ["Muling Detection", `₹${(financial.estimated_laundered ?? 0).toLocaleString()}`, "#88ff88"],
-                    ["Duration", `${financial.duration_hours ?? 0}h`, "#88ccff"],
-                    ["Transactions", financial.num_transactions ?? 0, "#ffcc00"],
-                    ["Members", ring.member_accounts?.length ?? 0, "#cc88ff"],
-                ].map(([label, value, color]) => (
-                    <div key={label} style={{
-                        background: "#111",
-                        border: "1px solid #1a1a1a",
-                        borderRadius: 4,
-                        padding: "8px 12px",
-                    }}>
-                        <div style={{
-                            color: "#444", fontSize: 9,
-                            letterSpacing: 1, marginBottom: 3
-                        }}>
-                            {label.toUpperCase()}
-                        </div>
-                        <div style={{
-                            color, fontSize: 15,
-                            fontWeight: "bold"
-                        }}>
-                            {value}
-                        </div>
-                    </div>
-                ))}
-            </div>
-
             {/* Row 2 — entry, exit, path */}
             <div style={{
                 display: "flex",
