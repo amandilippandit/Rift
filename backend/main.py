@@ -181,7 +181,7 @@ async def detect_money_muling(file: UploadFile = File(...)):
         if not required_columns.issubset(df.columns):
             raise HTTPException(
                 status_code=400,
-                detail=f"CSV must contain columns: {required_columns}. Found: {df.columns.tolist()}"
+                detail=f"Missing required columns: {required_columns - set(df.columns)}. Found: {df.columns.tolist()}"
             )
             
         result = analyze_transactions(df)
