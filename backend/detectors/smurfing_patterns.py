@@ -1,7 +1,7 @@
 import pandas as pd
 from typing import List, Dict, Any
 
-def detect_smurfing(df: pd.DataFrame, time_window_hours: int = 72) -> List[Dict[str, Any]]:
+def detect_smurfing(df: pd.DataFrame, time_window_hours: int = 72, min_fan_size: int = 10) -> List[Dict[str, Any]]:
     """Detects fan-in and fan-out patterns within a time window, filtering legitimate entities."""
     patterns = []
     
