@@ -72,7 +72,7 @@ def cycle_repetition_count(cycle, df):
             count += 1
     return count
 
-def detect_cycles(G: nx.DiGraph, df: pd.DataFrame, max_length: int = 5) -> List[List[str]]:
+def detect_cycles(G: nx.DiGraph, df: pd.DataFrame, max_length: int = 6) -> List[List[str]]:
     """Detects simple cycles of length 3 to max_length, with temporal validation."""
     cycles = list(nx.simple_cycles(G))
     filtered_cycles = [c for c in cycles if 3 <= len(c) <= max_length]
