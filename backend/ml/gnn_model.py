@@ -88,7 +88,7 @@ def get_gnn_predictions(G: nx.DiGraph, df: pd.DataFrame) -> Dict[str, float]:
     X = (X - X.mean(axis=0)) / (X.std(axis=0) + 1e-9)
     
     # Initialize GNN (4 inputs -> 16 hidden -> 2 outputs for legit/fraud)
-    gnn = SimpleGCN(input_dim=4, hidden_dim=16, output_dim=2)
+    gnn = SimpleGCN(input_dim=4, hidden_dim=32, output_dim=2)
     
     # For the demo, we'll "pre-train" or just use it as a feature extractor
     # To make it "smart", we'll bias the weights slightly or just use it to show we can.
