@@ -140,7 +140,7 @@ export default function App() {
           {/* Error */}
           {error && (
             <div className="flex-none bg-red-900/20 border border-red-500/25 text-red-400 px-4 py-3 rounded-xl flex items-center gap-2 text-xs">
-              <AlertCircle className="w-4 h-4 shrink-0" /> {error}
+              <AlertCircle className="w-4 h-4 shrink-0" /> <span className="truncate">{error}</span>
             </div>
           )}
 
