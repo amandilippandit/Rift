@@ -38,7 +38,7 @@ class ReportExporter:
                 "total_transactions" : len(self.df),
                 "date_range_start"   : str(self.df.timestamp.min()),
                 "date_range_end"     : str(self.df.timestamp.max()),
-                "algorithm_version"  : "2.0",
+                "algorithm_version"  : "2.1",
                 "detection_modules"  : [
                     "cycle_detection", "fan_in_out", "shell_chain",
                     "temporal_validation", "graph_contagion",
