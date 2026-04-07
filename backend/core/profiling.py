@@ -4,7 +4,7 @@ import datetime
 from typing import Dict, Any, List
 
 class PersonalAmountProfile:
-    def __init__(self, account_id, window_days=90):
+    def __init__(self, account_id: str, window_days: int = 90):
         self.account_id  = account_id
         self.window_days = window_days
         
