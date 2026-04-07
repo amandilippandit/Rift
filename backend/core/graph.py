@@ -1,6 +1,10 @@
 import networkx as nx
 import pandas as pd
 
+import logging
+
+logger = logging.getLogger(__name__)
+
 def build_graph(df: pd.DataFrame) -> nx.DiGraph:
     """Builds a directed graph from transaction data."""
     G = nx.DiGraph()
@@ -17,4 +21,5 @@ def build_graph(df: pd.DataFrame) -> nx.DiGraph:
             timestamp=row['timestamp'],
             transaction_id=row['transaction_id']
         )
+    logger.info(f"Graph built: {G.number_of_nodes()} nodes, {G.number_of_edges()} edges")
     return G
