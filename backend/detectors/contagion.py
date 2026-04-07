@@ -1,3 +1,4 @@
+"""Graph contagion propagation for suspicion score spreading."""
 import networkx as nx
 import pandas as pd
 import numpy as np
