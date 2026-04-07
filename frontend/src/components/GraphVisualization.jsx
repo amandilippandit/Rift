@@ -133,7 +133,7 @@ const GraphVisualization = ({ data, activeReconstruction = null }) => {
                 linkColor={link => link.color}
                 linkDirectionalArrowLength={3.5}
                 linkDirectionalArrowRelPos={1}
-                linkCurvature={0.25}
+                linkCurvature={0.2}
                 showNavInfo={false}
                 onNodeClick={node => {
                     const distance = 40;
