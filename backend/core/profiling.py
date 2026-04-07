@@ -142,7 +142,7 @@ def compute_s1_score(signals: Dict[str, float], weights: Dict[str, float] = None
         weights['p99_ratio']        * min(signals.get('p99_ratio', 0) / 5.0, 1.0) # Cap ratio impact at 5x
     )
 
-    return round(raw * 100, 2)  # 0-100
+    return min(round(raw * 100, 2), 100.0)  # Clamp to 0-100
 
 def rapid_inflow_exit_detector(
     account_id: str, 
