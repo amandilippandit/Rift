@@ -60,6 +60,10 @@ def _build_report_payload(result: dict) -> dict:
         "summary": summary
     }
 
+@app.get("/health")
+def health_check():
+    return {"status": "healthy", "version": "2.0.0"}
+
 @app.get("/")
 def read_root():
     return {"status": "ok", "message": "Money Muling Detection Engine is running in modular mode"}
